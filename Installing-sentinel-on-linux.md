@@ -21,6 +21,8 @@ Update system packages and ensure virtualenv is installed:
     $ sudo apt-get update
     $ sudo apt-get -y install python-virtualenv
 
+Go to your prefered installation folder. Generally `/home/user/` or `/root/` if your are root.
+
 ### 2. Install Sentinel
 
 Clone the Sentinel repo and install Python dependencies.
@@ -35,9 +37,11 @@ Set up a crontab entry to call Sentinel every minute:
 
     $ crontab -e
 
-In the crontab editor, add the lines below, replacing '/home/YOURUSERNAME/sentinel' to the path where you cloned sentinel to:
+In the crontab editor, add the lines below, replacing '/path-to-sentinel/' to the path where you cloned sentinel to:
 
-    * * * * * cd /home/YOURUSERNAME/sentinel && ./venv/bin/python bin/sentinel.py >/dev/null 2>&1
+    * * * * * cd /path-to-sentinel/sentinel && ./venv/bin/python bin/sentinel.py >/dev/null 2>&1
+
+If you want to print the current path use `pwd` command.
 
 ### 4. Test the Configuration
 
