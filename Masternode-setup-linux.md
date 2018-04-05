@@ -58,3 +58,6 @@ Save and quit : press CTRL+X, Y and then ENTER
 After 15 confirmations on masternode’s collateral you can start the node.
 
 `absolute-cli masternode start-alias ALIAS`
+
+### 8.Install the sentinel
+According to the instructions at [installing sentinel on linux](https://github.com/absolute-community/absolute/wiki/Installing-sentinel-on-linux)
