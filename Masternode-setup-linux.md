@@ -7,8 +7,11 @@ Give execution rights `chmod +x install.sh`
 Execute `./install.sh`
 
 ### 2.Run Absolute and get address to which you need to send ABS
+If you are logged as root, path should be `/root/`. 
 
-Go to installation path `cd absolute`
+If you are logged as a user, path should be `/home/user/`
+
+Go to installation path `cd Absolute`
 
 Execute Absolute daemon `absoluted`
 
