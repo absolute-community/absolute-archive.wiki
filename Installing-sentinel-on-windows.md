@@ -13,11 +13,11 @@ Download the sentinel: www.absolute-coin.com/sentinel-win64.exe
 In your wallet go to tools and then open wallet configuration file.
 
 Add the following if missing : 
-`rpcuser=someuser`
-`rpcpassword=somepass`
-`server=1`
-`rpcport=9918`
-`rpcconnect=127.0.0.1`
+`rpcuser=someuser`  
+`rpcpassword=somepass`  
+`server=1`  
+`rpcport=9918`  
+`rpcconnect=127.0.0.1`  
 
 **change someuser/somepass with whatever you want**
 
