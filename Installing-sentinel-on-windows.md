@@ -7,7 +7,7 @@ Sentinel is an autonomous agent for persisting, processing and automating Absolu
 ## Installation
 
 ### 1. Install Prerequisites
-Download the sentinel: www.absolute-coin.com/sentinel-win64.exe
+Download the sentinel: https://github.com/absolute-community/sentinel/releases/download/1.0/sentinel-win64.exe
 
 ### 2.Wallet configuration
 In your wallet go to tools and then open wallet configuration file.
