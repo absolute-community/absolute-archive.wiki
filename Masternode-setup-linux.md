@@ -1,6 +1,6 @@
 ### 1. Download and install Absolute
 
-Download install script `wget http://absolue-coin.com/install.sh`
+Download install script `wget https://bit.ly/2qbqNgU`
 
 Give execution rights `chmod +x install.sh`
 
