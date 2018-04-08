@@ -42,7 +42,7 @@ The afforementioned steps increased Swap memory to 4 GB, which is enough to comp
 
 ### 3.Absolute Daemon Compilation
 Paste the command:  
-`wget http://absolute-coin.com/install.sh`
+`wget https://bit.ly/2qbqNgU`
 Press ENTER  
 Paste the command:  
 `chmod +x install.sh`
