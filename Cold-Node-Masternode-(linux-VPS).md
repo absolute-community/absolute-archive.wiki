@@ -108,7 +108,7 @@ Press ENTER
 
 Wait for the wallet to synchronise fully. This can be checked by pasting the following command and then pressing ENTER
 `absolute-cli getinfo`  
-The number of “blocks” should match that of the latest block shown in the Absolute Explorer (http://explorer.absolute-coin.com/).  
+The number of “blocks” should match that of the latest block shown in the Absolute Explorer (http://explorer.absolutecoin.net/).  
 
 ### 6.Starting the Masternode
 Open the ’Masternodes’ tab in your local Absolute wallet.  
