@@ -60,7 +60,7 @@ Paste the command:
 `chmod +x install.sh`
 Press ENTER  
 Paste the command:  
-`./install.sh`
+`./install.sh your_mn_key`
 Press ENTER  
 
 **This operation is mandatory.**  
