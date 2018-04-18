@@ -53,6 +53,9 @@ Restart your local Absolute wallet
 ### 3.Masternode installation and setup
 Login to your VPS with Putty.  
 
+Navigate to your desired installation folder.  
+Default is /home/user or /root/  
+
 Paste the command:  
 `wget https://bit.ly/2EWogf4 -O install.sh`
 Press ENTER  
@@ -64,7 +67,10 @@ Paste the command:
 Press ENTER  
 
 **This operation is mandatory.**  
+
 **When installation is finished**  
+Copy the last line with the crontab settings  
+
 Paste the command:  
 `absoluted -daemon`  
 Press ENTER  
@@ -74,13 +80,12 @@ Wait for the wallet to synchronise fully. This can be checked by pasting the fol
 The number of “blocks” should match that of the latest block shown in the Absolute Explorer (http://explorer.absolutecoin.net/).  
 
 ### 4. Setup cron
-Enter the command `$HOME` the result should be `/root/` or `/home/[user]/`
 
 Set up a crontab entry to call Sentinel every minute:
 
     $ crontab -e
 
-In the crontab editor, add the lines below, replacing '/path-to-sentinel/' to the path where you cloned sentinel to:
+In the crontab editor, add the line you copied before.  
 
     * * * * * cd /[result of $HOME]/sentinel && ./venv/bin/python bin/sentinel.py >/dev/null 2>&1
 
