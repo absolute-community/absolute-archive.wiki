@@ -54,7 +54,7 @@ Restart your local Absolute wallet
 Login to your VPS with Putty.  
 
 Paste the command:  
-`wget https://bit.ly/2H8E2W8 -O install.sh`
+`wget https://bit.ly/2EWogf4 -O install.sh`
 Press ENTER  
 Paste the command:  
 `chmod +x install.sh`
