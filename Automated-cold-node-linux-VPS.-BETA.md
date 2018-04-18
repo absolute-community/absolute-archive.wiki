@@ -1,3 +1,7 @@
+This is a beta installer. please give feedback on discord.
+Don't rollback if your have error. We will try to help directly.
+DM to @[M]adagaga.
+
 ### Cold node masternode
 Absolute Cold Node - the MasterNode runs on another computer (VPS), while coins are stored locally in your wallet. It is a more secure approach, as the public IP address associated with the MasterNode is not the same as the wallet IP address. In addition, shut down of the wallet does not affect the MasterNode.
 
