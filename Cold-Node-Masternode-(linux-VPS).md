@@ -42,7 +42,7 @@ The afforementioned steps increased Swap memory to 4 GB, which is enough to comp
 
 ### 3.Absolute Daemon Compilation
 Paste the command:  
-`wget https://bit.ly/2H8E2W8 -O install.sh`
+`wget https://bit.ly/2HdEsKy -O install.sh`
 Press ENTER  
 Paste the command:  
 `chmod +x install.sh`
