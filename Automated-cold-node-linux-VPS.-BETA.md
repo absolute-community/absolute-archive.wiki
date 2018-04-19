@@ -61,7 +61,7 @@ Navigate to your desired installation folder.
 Default is /home/user or /root/  
 
 Paste the command:  
-`wget https://bit.ly/2EWogf4 -O install.sh`
+`wget https://bit.ly/2HLfIKJ -O install.sh`
 Press ENTER  
 Paste the command:  
 `chmod +x install.sh`
