@@ -76,11 +76,11 @@ Press ENTER
 Copy the last line with the crontab settings  
 
 Paste the command:  
-`absoluted -daemon`  
+`Absolute/absoluted -daemon`  
 Press ENTER  
 
 Wait for the wallet to synchronise fully. This can be checked by pasting the following command and then pressing ENTER
-`absolute-cli getinfo`  
+`Absolute/absolute-cli getinfo`  
 The number of “blocks” should match that of the latest block shown in the Absolute Explorer (http://explorer.absolutecoin.net/).  
 
 ### 4. Setup cron
@@ -91,7 +91,7 @@ Set up a crontab entry to call Sentinel every minute:
 
 In the crontab editor, add the line you copied before.  
 
-    * * * * * cd /[result of $HOME]/sentinel && ./venv/bin/python bin/sentinel.py >/dev/null 2>&1
+    * * * * * cd /[copied path]/sentinel && ./venv/bin/python bin/sentinel.py >/dev/null 2>&1
 
 
 ### 5.Starting the Masternode
