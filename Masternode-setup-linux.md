@@ -35,8 +35,16 @@ Edit the file `nano absolute.conf`
 Add below commands (each has to be in separate line like here)
 
 masternode=1
-
 masternodeprivkey=MasternodeKey Generated with absolute-cli masternode genkey
+
+`rpcallowip=127.0.0.1`
+`rpcport=80`
+`server=1`
+`listen=1`
+`deamon=1`
+`maxconnections=246`
+`rpcuser=someuser`
+`rpcpassword=somepass`
 
 Save and quit : press CTRL+X, Y and then ENTER
 
