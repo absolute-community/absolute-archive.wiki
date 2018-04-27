@@ -24,13 +24,22 @@ Add the following if missing :
 Save and close.
 
 ### 3.Sentinel Configuration
-Place the executable in the same folder as your wallet.
+To make it point to your absolute.conf, you have three options:  
 
-Create a shortcut for it.
+**A)** Create a file sentinel.conf in the same folder as the EXE with the following content: 
+ 
+`absolute_conf=C:\path\to\absolute.conf`  
 
-Go to the shortcut file Properties and add this on the end of Target line (it has to be separated by space):
+Start sentinel-win64.exe  
 
-**> “--config=C:\Users\yourwindowsusername-REPLACEIT\Appdata\Roaming\AbsoluteCore\absolute.conf”**
+**B)** From a console, execute the EXE by passing arguments sentinel-win64.exe --config=C:\path\to\absolute.conf  
+
+**C)** By creating a shortcut  
+
+Right click the sentinel-win64.exe, "Create Shortcut".  
+Right click the shortcut, Properties  
+Edit Target and, at the end, add a SPACE and then "--config=C:\path\to\absolute.conf" INCLUDING the quotes "  
+Double click the shortcut to start sentinel.  
 
 ### 4.Run the sentinel.
 Execute sentinel.
