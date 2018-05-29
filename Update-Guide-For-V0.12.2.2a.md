@@ -26,8 +26,8 @@ Remove old reference
 This part can throw error if file doesn't exist.  
 
 Create symblink as it will be easier for next update  
-`ln -s Absolute/absolute-cli /usr/local/bin/absolute-cli`  
-`ln -s Absolute/absoluted /usr/local/bin/absoluted` 
+`ln -s $HOME/Absolute/absolute-cli /usr/local/bin/absolute-cli`  
+`ln -s $HOME/Absolute/absoluted /usr/local/bin/absoluted` 
 
 Restart your MN 
 `~/Absolute/absolute-cli stop`  
