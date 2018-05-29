@@ -20,6 +20,15 @@ Copy absolute-cli and absoluted to your Absolute folder
 `sudo cp absolute-cli Absolute/absolute-cli`  
 `sudo cp absoluted Absolute/absoluted`  
 
+Remove old reference  
+`rm -r /usr/local/bin/absolute-cli`  
+`rm -r /usr/local/bin/absoluted`  
+This part can throw error if file doesn't exist.  
+
+Create symblink as it will be easier for next update  
+`ln -s Absolute/absolute-cli /usr/local/bin/absolute-cli`  
+`ln -s Absolute/absoluted /usr/local/bin/absoluted` 
+
 Restart your MN 
 `~/Absolute/absolute-cli stop`  
 `~/Absolute/absoluted -daemon`
