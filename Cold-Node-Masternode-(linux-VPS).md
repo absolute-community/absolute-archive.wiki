@@ -39,7 +39,7 @@ Paste the command:
 Press ENTER
 
 You can add the swap file information to the end of your /etc/fstab file by typing:
-`echo '/mnt/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab` 
+``echo '/mnt/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab`` 
 
 The afforementioned steps increased Swap memory to 4 GB, which is enough to compile the Absolute Daemon.
 
