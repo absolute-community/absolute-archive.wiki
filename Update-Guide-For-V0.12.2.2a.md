@@ -29,7 +29,7 @@ Create symblink as it will be easier for next update
 `ln -s $PWD/Absolute/absolute-cli /usr/local/bin/absolute-cli`  
 `ln -s $PWD/Absolute/absoluted /usr/local/bin/absoluted` 
 
-Restart your MN 
+Restart your MN  
 `absolute-cli stop`  
 `absoluted -daemon`
 
