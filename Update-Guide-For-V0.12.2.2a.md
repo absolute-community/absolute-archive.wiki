@@ -33,12 +33,49 @@ Restart your MN
 `absolute-cli stop`  
 `absoluted -daemon`
 
+You do not need to reinstall or reconfigure Sentinel with it was working fine before the upgrade.
+
 ### Linux hot wallet 
 If you are using absolute-qt, just replace the files with the new one, restart your wallet / daemon.
+
+Restart cold nodes
+'start alias'
  
 ## Windows update 
 
 Just replace the files with the new ones, then restart wallet / daemon.
 
+If your wallet logo does not update straight away:
+From the start menu type:
+'run`
+
+Then run command:
+'ie4uinit.exe -show' 
+
+
 ## Osx Update
 Not yet available. Old wallet continue to work till we get a OSX wallet.
+
+## Troubleshooting
+Due to the install process being not standardized before this point some old installs will be missing dependencies. You many receive an error such as: 'error while loading shared libraries: libboost_system.so.1.58.0'
+
+Remove absolute files:
+'rm -r Absolute'
+'rm -r tempABS'
+'rm install.sh'
+
+Backup or rename absolute.conf in .absolutecore
+
+Then recompile using this guide: https://github.com/absolute-community/absolute/wiki/Cold-Node-Masternode-(linux-VPS)
+
+Restore absolute.conf in .absolutecore folder
+
+Then restart the node:
+'cd Absolute'
+'absoluted -daemon'
+
+Check the the node has synced correctly:
+'absolute-cli getinfo'
+
+Block information can be found on explorer here:
+https://explorer.absolutecoin.net/
