@@ -7,7 +7,7 @@ You don't need to stop/start or anything with sentinel.
 ## Cold / Linux Masternode update
 ### Cold wallet masternode (VPS) 
 From your shell (or putty).  
-Go to your home folder   
+Go to your home folder or install folder  
 `cd $HOME` hit ENTER  
 
 Download the last release   
@@ -21,9 +21,9 @@ Copy absolute-cli and absoluted to your Absolute folder
 `sudo cp absolute_12.2.2_linux/absoluted Absolute/absoluted`  
 
 Remove old reference  
-`rm -r /usr/local/bin/absolute-cli`  
-`rm -r /usr/local/bin/absoluted`  
-This part can throw error if file doesn't exist.  
+`rm -rf /usr/local/bin/absolute-cli`  
+`rm -rf /usr/local/bin/absoluted`  
+
 
 Create symblink as it will be easier for next update  
 `ln -s $PWD/Absolute/absolute-cli /usr/local/bin/absolute-cli`  
