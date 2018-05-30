@@ -17,8 +17,8 @@ Decompress
 `tar -zxvf absolute_12.2.2_linux.tar.gz`
 
 Copy absolute-cli and absoluted to your Absolute folder  
-`sudo cp absolute_12.2.1_linux/absolute-cli Absolute/absolute-cli`  
-`sudo cp absolute_12.2.1_linux/absoluted Absolute/absoluted`  
+`sudo cp absolute_12.2.2_linux/absolute-cli Absolute/absolute-cli`  
+`sudo cp absolute_12.2.2_linux/absoluted Absolute/absoluted`  
 
 Remove old reference  
 `rm -r /usr/local/bin/absolute-cli`  
