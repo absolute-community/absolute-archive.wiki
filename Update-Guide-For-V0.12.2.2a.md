@@ -17,8 +17,8 @@ Decompress
 `tar -zxvf absolute_12.2.2_linux.tar.gz`
 
 Copy absolute-cli and absoluted to your Absolute folder  
-`sudo cp absolute-cli Absolute/absolute-cli`  
-`sudo cp absoluted Absolute/absoluted`  
+`sudo cp absolute_12.2.1_linux/absolute-cli Absolute/absolute-cli`  
+`sudo cp absolute_12.2.1_linux/absoluted Absolute/absoluted`  
 
 Remove old reference  
 `rm -r /usr/local/bin/absolute-cli`  
@@ -26,12 +26,12 @@ Remove old reference
 This part can throw error if file doesn't exist.  
 
 Create symblink as it will be easier for next update  
-`ln -s $HOME/Absolute/absolute-cli /usr/local/bin/absolute-cli`  
-`ln -s $HOME/Absolute/absoluted /usr/local/bin/absoluted` 
+`ln -s $PWD/Absolute/absolute-cli /usr/local/bin/absolute-cli`  
+`ln -s $PWD/Absolute/absoluted /usr/local/bin/absoluted` 
 
 Restart your MN 
-`~/Absolute/absolute-cli stop`  
-`~/Absolute/absoluted -daemon`
+`absolute-cli stop`  
+`absoluted -daemon`
 
 ### Linux hot wallet 
 If you are using absolute-qt, just replace the files with the new one, restart your wallet / daemon.
