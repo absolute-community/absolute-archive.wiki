@@ -57,7 +57,17 @@ Then run command:
 Not yet available. Old wallet continue to work till we get a OSX wallet.
 
 ## Troubleshooting
-Due to the install process being unstandardized before this point some old installs will be missing dependencies. You many receive an error such as: `error while loading shared libraries: libboost_system.so.1.58.0`    
+Due to the install process being unstandardized before this point some old installs will be missing dependencies. You many receive an error such as: `error while loading shared libraries: libboost_system.so.1.58.0`   
+
+Try to install dependencies:     
+`sudo apt-get install libboost-all-dev`     
+`sudo apt-get install software-properties-common`     
+`sudo add-apt-repository ppa:bitcoin/bitcoin`     
+`sudo apt-get update`     
+`sudo apt-get install libdb4.8-dev libdb4.8++-dev`    
+`sudo apt-get install libevent-dev`    
+
+Try to restart the wallet, if it fails again then continue below:
 
 Remove absolute files:     
 `rm -r Absolute`    
