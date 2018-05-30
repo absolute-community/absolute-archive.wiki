@@ -14,7 +14,7 @@ Download the last release
 `wget https://github.com/absolute-community/absolute/releases/download/12.2.2/absolute_12.2.2_linux.tar.gz -O absolute_12.2.2_linux.tar.gz`  
 
 Decompress  
-`tar -zxvf absolute_12.2.1_linux.tar.gz`
+`tar -zxvf absolute_12.2.2_linux.tar.gz`
 
 Copy absolute-cli and absoluted to your Absolute folder  
 `sudo cp absolute-cli Absolute/absolute-cli`  
