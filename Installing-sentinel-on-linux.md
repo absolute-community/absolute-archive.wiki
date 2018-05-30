@@ -27,6 +27,7 @@ Go to your prefered installation folder. Generally `/home/user/` or `/root/` if 
 
 Clone the Sentinel repo and install Python dependencies.
 
+    $ cd $HOME/.absolutecore
     $ git clone https://github.com/absolute-community/sentinel.git && cd sentinel
     $ virtualenv ./venv
     $ ./venv/bin/pip install -r requirements.txt
@@ -39,7 +40,7 @@ Set up a crontab entry to call Sentinel every minute:
 
 In the crontab editor, add the lines below, replacing '/path-to-sentinel/' to the path where you cloned sentinel to:
 
-    * * * * * cd /path-to-sentinel/sentinel && ./venv/bin/python bin/sentinel.py >/dev/null 2>&1
+    * * * * * cd $HOME/.absolutecore/sentinel && ./venv/bin/python bin/sentinel.py >/dev/null 2>&1
 
 If you want to print the current path use `pwd` command.
 
@@ -47,20 +48,23 @@ If you want to print the current path use `pwd` command.
 
 Test the config by runnings all tests from the sentinel folder you cloned into
 
+    $ cd $HOME/.absolutecore/sentinel
     $ ./venv/bin/py.test ./test
 
 With all tests passing and crontab setup, Sentinel will stay in sync with absoluted and the installation is complete
 
 ## Configuration
 
-An alternative (non-default) path to the `absolute.conf` file can be specified in `sentinel.conf`:
+An alternative (non-default) path to the `absolute.conf` file can be specified in `sentinel.conf`;
+remove the 1st char `#` and replace `/alternativepath/` there:
 
-    absolute_conf=/path/to/absolute.conf
+    absolute_conf=/alternativepath/absolute.conf
 
 ## Troubleshooting
 
 To view debug output, set the `SENTINEL_DEBUG` environment variable to anything non-zero, then run the script manually:
 
+    $ cd $HOME/.absolutecore/sentinel
     $ SENTINEL_DEBUG=1 ./venv/bin/python bin/sentinel.py
 
 ### License
