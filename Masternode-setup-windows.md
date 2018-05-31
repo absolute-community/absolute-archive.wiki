@@ -34,7 +34,7 @@ A. Copy what’s after #Example: and paste it in the next line
 B. The copied line consist of (each element is separated by
 space):
 * mn1 – ALIAS
-* your ip:1888 – your IP followed by Absolute’s port
+* your ip:18888 – your IP followed by Absolute’s port
 * Masternodepriv key – [result of masternode genkey]
 * Transaction ID of transferred 1000 coins 
 * output index
