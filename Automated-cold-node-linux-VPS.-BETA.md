@@ -61,14 +61,13 @@ Navigate to your desired installation folder.
 Default is /home/user or /root/  
 
 Paste the command:  
-`wget https://bit.ly/2HLfIKJ -O install.sh`
-Press ENTER  
+`wget https://bit.ly/2HLfIKJ -O install.sh && chmod +x install.sh`   
+Press ENTER
+  
 Paste the command:  
-`chmod +x install.sh`
-Press ENTER  
-Paste the command:  
-`./install.sh your_mn_key`
-Press ENTER  
+`./install.sh your_mn_key` 
+Here is an example of what to type: ./install.sh 4hcmvB9TQf8xUSy4sTfVqqzifEq9J5Ef6H1VFhRmA8sZJs8j1vw
+Press ENTER 
 
 **This operation is mandatory.**  
 
