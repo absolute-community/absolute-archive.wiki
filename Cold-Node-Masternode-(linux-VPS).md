@@ -46,13 +46,7 @@ The afforementioned steps increased Swap memory to 4 GB, which is enough to comp
 
 ### 3.Absolute Daemon Compilation
 Paste the command:  
-`wget https://bit.ly/2HdEsKy -O install.sh`
-Press ENTER  
-Paste the command:  
-`chmod +x install.sh`
-Press ENTER  
-Paste the command:  
-`./install.sh`
+`wget https://bit.ly/2HdEsKy -O install.sh && chmod +x install.sh && ./install.sh`
 Press ENTER  
 
 **This operation is mandatory. Depending on your VPS and internet bandwidth it may may take up to 60 minutes.**
