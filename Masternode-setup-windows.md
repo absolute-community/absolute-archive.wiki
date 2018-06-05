@@ -22,7 +22,7 @@ masternodeprivkey=[result of masternode genkey]
 externalip=your external ip. You can get it from http://whatismyip.org/
 
 
-**Additionally keep 18888 pot open (it shuld be open in default setings, if it’s not you should open it following the manual of your router)**
+**Additionally keep 18888 port open (it should be open by default settings, if not you should open it following the manual of your router)**
 
 If you successfully input required information in config file you can save
 and close it.
