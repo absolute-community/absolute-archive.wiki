@@ -4,7 +4,7 @@ Download install script `wget https://bit.ly/2HdEsKy -O install.sh`
 
 Give execution rights `chmod +x install.sh`
 
-Execute `./install.sh`
+Execute `sudo ./install.sh`
 
 ### 2.Run Absolute and get address to which you need to send ABS
 If you are logged as root, path should be `/root/`. 
