@@ -6,7 +6,7 @@ No more no less. Becareful of fees.
 ### 2.Generate MasternodeKey and outputs
 In your wallet,  go to tools and then “Debug console” and type in : `masternode genkey`
 
-Then type :  `masternnode outputs`
+Then type :  `masternode outputs`
 
 Save those, we will need them.
 
