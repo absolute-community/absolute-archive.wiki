@@ -7,7 +7,7 @@ Miner Version - CCminer 2.2.5 Cuda 9
 
 ## Install
 Downloaded the miner pack from here:   
-https://github.com/absolute-community/absolute/blob/master/minerpack/ABS%20Miner%20Pack%20V1.0.zip
+[Miner Pack V1.0](https://github.com/absolute-community/absolute/blob/master/minerpack/ABS%20Miner%20Pack%20V1.0.zip)
 
 ## Setup
 Edit pool file desired RUN - ABS - 'Pool name' file with notepad
