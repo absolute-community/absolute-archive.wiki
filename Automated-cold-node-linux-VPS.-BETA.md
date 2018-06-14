@@ -67,7 +67,7 @@ Press ENTER
 Paste the command:  
 `./install.sh your_mn_key`     
 Replacing "your_mn_key" with your priv key you have already generated from the windows wallet.     
-Here is an example of what to type: ./install.sh 4hcmvB9TQf8xUSy4sTfVqqzifEq9J5Ef6H1VFhRmA8sZJs8j1vw    
+Here is an example of what to type: `./install.sh 4hcmvB9TQf8xUSy4sTfVqqzifEq9J5Ef6H1VFhRmA8sZJs8j1vw`    
 Press ENTER    
 
 **This operation is mandatory.**  
