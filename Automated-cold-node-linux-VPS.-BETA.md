@@ -102,5 +102,5 @@ Select ’MN1’ and click ’Start Alias’.
 Click ’Yes’.  
 ’Sucessfully started MN1’ message should show up.  
 Congratulations, your Absolute MasterNode is running!  
-You should receive first rewards within 100-120 hours.  
+You should receive first rewards within 120-140 hours.  
 
