@@ -42,7 +42,17 @@ You can add the swap file information to the end of your /etc/fstab file by typi
 
 `echo '/mnt/myswap.swap swap swap defaults 0 0' | sudo tee -a /etc/fstab`
 
-The afforementioned steps increased Swap memory to 4 GB, which is enough to compile the Absolute Daemon.
+Now we can do some tweaking. Swapiness param determines how often the system swaps datta out of memory to the swap. This value is between 0 & 100% (The percentage of memory that will trigger the use of swap). Lets change this to 10.
+
+`sudo sysctl vm.swappiness=10`     
+
+and to make it permanent
+
+`echo “vm.swappiness = 10” >> /etc/sysctl.conf`    
+
+The aforementioned steps increased Swap memory to 4 GB, which is enough to compile the Absolute Daemon.
+
+
 
 ### 3.Absolute Daemon Compilation
 Paste the command:  
