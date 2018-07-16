@@ -1,14 +1,13 @@
 This is a beta installer. please give feedback on discord.
 Don't rollback if your have error. We will try to help directly.
-DM to @[M]adagaga.
 
 ### Cold node masternode
 Absolute Cold Node - the MasterNode runs on another computer (VPS), while coins are stored locally in your wallet. It is a more secure approach, as the public IP address associated with the MasterNode is not the same as the wallet IP address. In addition, shut down of the wallet does not affect the MasterNode.
 
 ### Prerequisites
-1000 ABS Collateral: The required collateral for the Absolute Master Node setup is 1000 coins.  
+2500 ABS Collateral: The required collateral for the Absolute Master Node setup is 2500 coins.  
 No more no less.  
-A local wallet: Place where you will store the collateral of 1000 ABS.  
+A local wallet: Place where you will store the collateral of 2500 ABS.  
 Windows or linux wallets are accepted.  
 SSH client for your VPS: We recommend Putty client if you are on windows or directly ssh from OSX/Linux.
 https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
@@ -17,7 +16,7 @@ https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 Generate a new address in your local wallet **(NOT the VPS)**. Label it with ’MN1’. 
 _This label can be given any name you want, but for the purpose of this guide we will call it ’MN1’._
 
-Transfer `EXACTLY` 1000 ABS to the newly generated address. Ensure that the ’Subtract fee from amount’ box is **NOT checked.**  
+Transfer `EXACTLY` 2500 ABS to the newly generated address. Ensure that the ’Subtract fee from amount’ box is **NOT checked.**  
 The transfer requires 15 confirmations before the MasterNode launch. The status of the transaction can be checked in the
 ’Overview’ wallet tab or by double clicking the transaction in the ’Transactions’ section.
 
