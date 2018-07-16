@@ -2,11 +2,11 @@
 Absolute Cold Node - the MasterNode runs on another computer (VPS), while coins are stored locally in your wallet. It is a more secure approach, as the public IP address associated with the MasterNode is not the same as the wallet IP address. In addition, shut down of the wallet does not affect the MasterNode.
 
 ### Prerequisites
-1000 ABS Collateral: The required collateral for the Absolute Master Node setup is 1000 coins. 
+2500 ABS Collateral: The required collateral for the Absolute Master Node setup is 2500 coins. 
 
 No more no less.
 
-A local wallet: Place where you will store the collateral of 1000 ABS.
+A local wallet: Place where you will store the collateral of 2500 ABS.
 
 Windows or linux wallets are accepted.
 
@@ -61,11 +61,11 @@ Press ENTER
 
 **This operation is mandatory. Depending on your VPS and internet bandwidth it may may take up to 60 minutes.**
 
-### 4.Send the collateral of 1000 ABS & generate private key and transaction hash
+### 4.Send the collateral of 2500 ABS & generate private key and transaction hash
 Generate a new address in your local wallet **(NOT the VPS)**. Label it with ’MN1’. 
 _This label can be given any name you want, but for the purpose of this guide we will call it ’MN1’._
 
-Transfer `EXACTLY` 1000 ABS to the newly generated address. Ensure that the ’Subtract fee from amount’ box is **NOT checked.**  
+Transfer `EXACTLY` 2500 ABS to the newly generated address. Ensure that the ’Subtract fee from amount’ box is **NOT checked.**  
 The transfer requires 15 confirmations before the MasterNode launch. The status of the transaction can be checked in the
 ’Overview’ wallet tab or by double clicking the transaction in the ’Transactions’ section.
 
