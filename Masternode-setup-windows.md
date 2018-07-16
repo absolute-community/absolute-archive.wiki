@@ -1,4 +1,4 @@
-### 1.Send 1000 ABS to your address
+### 1.Send 2500 ABS to your address
 No more no less. Becareful of fees.
 
 **Wait for 15 confirmations.**
@@ -36,7 +36,7 @@ space):
 * mn1 – ALIAS
 * your ip:18888 – your IP followed by Absolute’s port
 * Masternodepriv key – [result of masternode genkey]
-* Transaction ID of transferred 1000 coins 
+* Transaction ID of transferred 2500 coins 
 * output index
 
 Last two elements are acquired with the command "masternnode outputs"
