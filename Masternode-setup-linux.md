@@ -17,7 +17,7 @@ Execute Absolute daemon `absoluted`
 
 Get receiving address for the MN collateral `absolute-cli getaccountaddress 0`
 
-### 3.Send 1000 ABS to the obtained address
+### 3.Send 2500 ABS to the obtained address
 No more no less, becareful with the fees.
 
 ### 4.Generate MasternodeKey and outputs. 
@@ -67,7 +67,7 @@ B. The copied line consist of (each element is separated by space):
 * mn1 – ALIAS (you may put anything here) 
 * your IP:18888 – your IP followed by Absolute’s port
 * Masternodeprivkey
-* transaction ID of transferred 1000 coins
+* transaction ID of transferred 2500 coins
 * output index
 **Last two elements are acquired from masternode outputs command.**
 
