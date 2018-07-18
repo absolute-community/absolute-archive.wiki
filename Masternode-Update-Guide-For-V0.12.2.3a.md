@@ -64,5 +64,4 @@ Then run command:
 
 
 Block information can be found on explorer here:
-https://explorer.absolutecoin.net/
-https://mninfo.absolutecoin.net
+https://explorer.absolutecoin.net/ or https://mninfo.absolutecoin.net
