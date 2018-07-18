@@ -1,8 +1,10 @@
-### Cold node masternode
-Absolute Cold Node - the MasterNode runs on another computer (VPS), while coins are stored locally in your wallet. It is a more secure approach, as the public IP address associated with the MasterNode is not the same as the wallet IP address. In addition, shut down of the wallet does not affect the MasterNode.
+### Cold Node Masternode
+A Masternode runs on another computer (VPS) which acts as the cold node, while the coins are stored locally in your wallet (Hot Node). This is a more secure approach than just running a hot wallet, as the public IP address associated with the MasterNode is not the same as the wallet IP address. In addition, the shut down of the hot node wallet does not affect the MasterNode.
+
+This installer will run a full compile of the Absolute wallet from source. The estimated time of compiling is based on hardware setup but can take up to 60 minutes.
 
 ### Prerequisites
-2500 ABS Collateral: The required collateral for the Absolute Master Node setup is 2500 coins. 
+2500 ABS Collateral: The required collateral for the Absolute Master Node setup is 2500 coins as of V12.2.3a. 
 
 No more no less.
 
