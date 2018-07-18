@@ -126,7 +126,8 @@ You should see ’MN1’ in ’Your Masternodes’ tab.
 Select ’MN1’ and click ’Start Alias’.  
 Click ’Yes’.  
 ’Sucessfully started MN1’ message should show up.  
-Congratulations, your Absolute MasterNode is running!  
+Congratulations, your Absolute MasterNode is running!
+
 Check your Masternode receiving address at mninfo.absolutecoin.net for your estimated reward times.
 
 ### 7.Install the sentinel
