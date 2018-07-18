@@ -128,7 +128,7 @@ Click ’Yes’.
 ’Sucessfully started MN1’ message should show up.  
 Congratulations, your Absolute MasterNode is running!
 
-Check your Masternode receiving address at mninfo.absolutecoin.net for your estimated reward times.
+Check your Masternode receiving address at https://mninfo.absolutecoin.net for your estimated reward times.
 
 ### 7.Install the sentinel
 According to the instructions at [installing sentinel on linux](https://github.com/absolute-community/absolute/wiki/Installing-Sentinel-(V1.2)-on-Linux)
