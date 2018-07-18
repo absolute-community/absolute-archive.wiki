@@ -1,1 +1,1 @@
-<img src="http://info.absolutecoin.net/images/Wiki.gif" width="600" height="360">
+<img src="http://info.absolutecoin.net/images/Wiki.gif" width="700" height="360">
