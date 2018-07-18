@@ -1,4 +1,32 @@
-![](https://info.absolutecoin.net/images/Wiki.gif)
+<img src="http://info.absolutecoin.net/images/Wiki.gif" width="680" height="382">
 
-Absolute Wiki!
+
+
+
+#  Absolute Wiki
+Welcome to the Absolute wiki, our wiki is split into three areas: Install, Configuration and Upgrade Guides. Each have there own page on the wiki. We also have PDF versions available, these links are below under each section. 
+
+## 1. Install Guides
+### 1.1 Automated Compiler Cold Node Masternode Linux (VPS)
+This automated script installs the wallet and Sentinel on Ubuntu 14.04 and 16.04 under the root user. 
+### 1.2 Automated Installer Precomplied Binaries Cold Node Linux (VPS)
+This automated script compiles the wallet from source and then installs the wallet on your VPS. Sentinel must be install separately from section 1.3 below.  
+### 1.3 Installing Sentinel (V1.2) on Linux
+Sentinel is mandatory if you are running a Masternode. If you are compiling yourself, then using this guide will allow for the correct installation of Sentinel after the wallet is configured and running.
+### 1.4 Installing Sentinel (V1.2) on Windows
+If you are running a windows Masternode (Hot Node), then Sentinel is mandatory for correct configuration of your node.
+
+## 2. Configuration Guides
+### 2.1 Masternode Configuration on Linux
+This configuration guide looking at setting up the correct Masternode private keys and outputs.
+### 2.1 Masternode Configuration on Windows
+This configuration guide outlines command set for setting up the correct Masternode private keys and outputs.
+
+## 3. Upgrade Guides
+### 3.1 Masternode Update Guide For V12.2.3a
+If you are upgrading from V12.2.1a or V12.2.2a, this guide will show you how to correctly upgrade to version V12.2.3a.
+
+
+
+
 
