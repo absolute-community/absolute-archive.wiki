@@ -130,4 +130,4 @@ Congratulations, your Absolute MasterNode is running!
 You should receive first rewards within 120-140 hours.  
 
 ### 7.Install the sentinel
-According to the instructions at [installing sentinel on linux](https://github.com/absolute-community/absolute/wiki/Installing-sentinel-on-linux)
+According to the instructions at [installing sentinel on linux](https://github.com/absolute-community/absolute/wiki/Installing-Sentinel-V1.2-on-Linux)
