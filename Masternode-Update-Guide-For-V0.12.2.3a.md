@@ -3,8 +3,8 @@
 # /!\ If you are running a local wallet, backup it first /!\
 
 ### Upgrade your Masternodes.
-1k ABS masternode will be disabled on 25 July.  
-You can not upgrade your masternode with the same key. You just have to remove (or comment) MN lines and create new MN with 2.5k ABS.
+1000 ABS masternode will be disabled on 25 July.  
+You can not upgrade your masternode with the same key. You just have to remove (or comment) MN lines and create new MN with 2500 ABS.
 
 Before creating you MN, be sure to have the latest version of all binaries.
 
@@ -65,3 +65,4 @@ Then run command:
 
 Block information can be found on explorer here:
 https://explorer.absolutecoin.net/
+https://mninfo.absolutecoin.net
