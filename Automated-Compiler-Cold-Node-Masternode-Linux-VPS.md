@@ -127,7 +127,7 @@ Select ’MN1’ and click ’Start Alias’.
 Click ’Yes’.  
 ’Sucessfully started MN1’ message should show up.  
 Congratulations, your Absolute MasterNode is running!  
-You should receive first rewards within 120-140 hours.  
+Check your Masternode receiving address at mninfo.absolutecoin.net for your estimated reward times.
 
 ### 7.Install the sentinel
 According to the instructions at [installing sentinel on linux](https://github.com/absolute-community/absolute/wiki/Installing-Sentinel-(V1.2)-on-Linux)
