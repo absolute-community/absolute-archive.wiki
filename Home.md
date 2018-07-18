@@ -24,7 +24,7 @@ This configuration guide outlines command set for setting up the correct Mastern
 
 ## 3. Upgrade Guides
 ### 3.1 Masternode Update Guide For V12.2.3a
-If you are upgrading from V12.2.1a or V12.2.2a, this guide will show you how to correctly upgrade to version V12.2.3a.
+If you are upgrading from V0.12.2.1a or V0.12.2.2a, this guide will show you how to correctly upgrade to version V0.12.2.3a.
 
 
 
