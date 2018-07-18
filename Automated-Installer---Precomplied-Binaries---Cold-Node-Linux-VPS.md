@@ -81,7 +81,7 @@ Press ENTER
 
 Wait for the wallet to synchronise fully. This can be checked by pasting the following command and then pressing ENTER
 `Absolute/absolute-cli getinfo`  
-The number of “blocks” should match that of the latest block shown in the Absolute Explorer (http://explorer.absolutecoin.net/).  
+The number of “blocks” should match that of the latest block shown in the Absolute Explorer (http://explorer.absolutecoin.net/ or https://mninfo.absolutecoin.net).  
 
 ### 4. Setup cron
 
