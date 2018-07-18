@@ -1,4 +1,4 @@
-# Absolute Sentinel
+# Absolute Sentinel V1.2
 
 An all-powerful toolset for Absolute.
 
