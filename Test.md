@@ -1,0 +1,1 @@
+![Test](https://info.absolutecoin.net/images/Wiki1.gif)
