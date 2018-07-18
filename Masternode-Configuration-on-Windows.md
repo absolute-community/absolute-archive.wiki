@@ -49,4 +49,4 @@ Close the file and go to the Settings > Options > Wallet and enable “Show Mast
 Now you will be able to see your masternode in Masternodes Tab in the wallet. Go there and start your masternode.
 
 ### 6.Install the sentinel
-According to the instructions at [installing sentinel on windows](https://github.com/absolute-community/absolute/wiki/Installing-sentinel-on-windows)
+According to the instructions at [installing sentinel on windows](https://github.com/absolute-community/absolute/wiki/Installing-Sentinel-(V1.2)-on-Linux)
