@@ -2,17 +2,17 @@ This is a beta installer. please give feedback on discord.
 Don't rollback if your have error. We will try to help directly.
 
 ### Cold node masternode
-Absolute Cold Node - the MasterNode runs on another computer (VPS), while coins are stored locally in your wallet. It is a more secure approach, as the public IP address associated with the MasterNode is not the same as the wallet IP address. In addition, shut down of the wallet does not affect the MasterNode.
+A Masternode runs on another computer (VPS) which acts as the cold node, while the coins are stored locally in your wallet (Hot Node). This is a more secure approach than just running a hot wallet, as the public IP address associated with the MasterNode is not the same as the wallet IP address. In addition, the shut down of the hot node wallet  does not affect the MasterNode.
 
 ### Prerequisites
-2500 ABS Collateral: The required collateral for the Absolute Master Node setup is 2500 coins.  
+2500 ABS Collateral: The required collateral for the Absolute Master Node setup is 2500 coins as of version 12.2.3a.  
 No more no less.  
 A local wallet: Place where you will store the collateral of 2500 ABS.  
 Windows or linux wallets are accepted.  
 SSH client for your VPS: We recommend Putty client if you are on windows or directly ssh from OSX/Linux.
 https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 
-### 1.Send the collateral of 1000 ABS & generate private key and transaction hash
+### 1.Send the collateral of 2500 ABS & generate private key and transaction hash
 Generate a new address in your local wallet **(NOT the VPS)**. Label it with ’MN1’. 
 _This label can be given any name you want, but for the purpose of this guide we will call it ’MN1’._
 
@@ -26,7 +26,7 @@ Paste the command:
 Press ENTER to generate your private key  
 Save the output. It will be needed in upcoming steps.  
 
-**Wait for 15 confirmations of your collateral (1000 ABS) before running the next command!**
+**Wait for 15 confirmations of your collateral (25000 ABS) before running the next command!**
 
 Paste the command:  
 `masternode outputs`
@@ -101,5 +101,6 @@ Select ’MN1’ and click ’Start Alias’.
 Click ’Yes’.  
 ’Sucessfully started MN1’ message should show up.  
 Congratulations, your Absolute MasterNode is running!  
-You should receive first rewards within 120-140 hours.  
+
+Check your Masternode receiving address at [mninfo.absolutecoin.net](https://mninfo.absolutecoin.net) for your estimated reward times.
 
