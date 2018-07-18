@@ -8,7 +8,7 @@ Welcome to the Absolute wiki, our wiki is split into three areas: Install, Confi
 
 ## 1. Install Guides
 ### 1.1 [Automated Compiler Cold Node Masternode Linux (VPS)](https://github.com/absolute-community/absolute/wiki/Automated-Compiler-Cold-Node-Masternode-Linux-VPS)
-This automated script installs the wallet and Sentinel on Ubuntu 14.04 and 16.04 under the root user.       
+This automated script installs the wallet and Sentinel on Ubuntu 14.04 and 16.04 under the root user. 
 PDF Guide: [Absolute - Automated Compiler Cold Node](https://info.absolutecoin.net/docs/Absolute%20-%20Automated%20Compiler%20Cold%20Node.pdf)
 
 ### 1.2 Automated Installer Precomplied Binaries Cold Node Linux (VPS)
