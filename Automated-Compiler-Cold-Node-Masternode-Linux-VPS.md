@@ -4,7 +4,7 @@ A Masternode runs on another computer (VPS) which acts as the cold node, while t
 This installer will run a full compile of the Absolute wallet from source. The estimated time of compiling is based on hardware setup but can take up to 60 minutes.
 
 ### Prerequisites
-2500 ABS Collateral: The required collateral for the Absolute Master Node setup is 2500 coins as of V12.2.3a. 
+2500 ABS Collateral: The required collateral for the Absolute Master Node setup is 2500 coins as of V0.12.2.3a. 
 
 No more no less.
 
