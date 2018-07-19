@@ -1,6 +1,6 @@
 ## Here we are! Collateral increase to 2500 ABS
 
-# /!\ If you are running a local wallet, backup it first /!\
+# /!\ If you are running a local wallet, backup it up first /!\
 
 ### Pre-configurationn to V0.12.2.3a.
 1000 ABS masternode will be disabled on 25 July. After this date no rewards will be issued to these nodes. 
