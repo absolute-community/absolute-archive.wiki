@@ -1,17 +1,19 @@
-## Here we are ! Collateral increase to 2.5K ABS
+## Here we are! Collateral increase to 2500 ABS
 
 # /!\ If you are running a local wallet, backup it first /!\
 
-### Upgrade your Masternodes.
-1000 ABS masternode will be disabled on 25 July.  
-You can not upgrade your masternode with the same key. You just have to remove (or comment) MN lines and create new MN with 2500 ABS.
+### Pre-configurationn to V0.12.2.3a.
+1000 ABS masternode will be disabled on 25 July. After this date no rewards will be issued to these nodes. 
+You can not upgrade your masternode with the same Masternode Private key. 
 
-Before creating you MN, be sure to have the latest version of all binaries.
+You must edit your MN lines within the masternode.conf file. The masternode private keys and transaction hashes from the new 2500 ABS transaction must be added for each masternode.
+
+Before creating you MN, be sure to have the latest version of all the binaries.
 
 ### Update Sentinel to v1.2
 You don't need to stop/start or anything with sentinel.
 Go to your sentinel folder  
-Execute `git pull`. This command should get changed files only. 
+Execute command: `git pull`. This command should get changed files only. 
 
 That's it, sentinel update is done.  
 
@@ -45,7 +47,7 @@ Restart your MN
 `absoluted -daemon`
 
 
-### Linux hot wallet 
+## Linux hot wallet 
 If you are using absolute-qt, just replace the files with the new one, restart your wallet / daemon.
 
 Restart cold nodes
