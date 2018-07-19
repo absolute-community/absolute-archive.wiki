@@ -1,4 +1,4 @@
-### 1.Send 2500 ABS to your address
+### 1.Send 2500 ABS to your address (Only available after the 21st on version V0.12.2.3a)
 No more no less, be careful with the fees. The has to be sent in one transaction.
 
 **Wait for 15 confirmations.**
