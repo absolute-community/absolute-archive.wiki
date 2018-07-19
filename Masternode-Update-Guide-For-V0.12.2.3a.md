@@ -2,20 +2,24 @@
 
 # /!\ If you are running a local wallet, backup it up first /!\
 
-### Pre-configurationn to V0.12.2.3a.
-1000 ABS masternode will be disabled on 25 July. After this date no rewards will be issued to these nodes. 
-You can not upgrade your masternode with the same Masternode Private key. 
+### Pre-configuration to V0.12.2.3a.
+1000 ABS Masternodes will be disabled on 25 July. After this date no rewards will be issued to these nodes. You cannot upgrade your Masternode with the same Masternode Private key which you used on 1000 ABS Masternodes. These musts all be generated again from the new wallet.
 
-You must edit your MN lines within the masternode.conf file. The masternode private keys and transaction hashes from the new 2500 ABS transaction must be added for each masternode.
+You must edit your MN lines within the masternode.conf file. The Masternode private keys and transaction hashes from the new 2500 ABS transaction must be added for each Masternode.
 
 Before creating you MN, be sure to have the latest version of all the binaries.
 
 ### Update Sentinel to v1.2
-You don't need to stop/start or anything with sentinel.
-Go to your sentinel folder  
-Execute command: `git pull`. This command should get changed files only. 
+Sentinel V1.2 will be mandatory after the spork is activated on the 25th of July 2018. After this any Masternode that does not show as “Enabled” will not be rewarded. 
 
-That's it, sentinel update is done.  
+On you VPS, you don't need to stop/start or anything with sentinel. 
+
+Go to your sentinel folder
+
+Execute command: `git pull`. This command will get changed files only from the git hub repository. That's it, sentinel update is done. Here is an example:
+
+![](http://info.absolutecoin.net/images/SentinelV1.2update.PNG)
+
 
 ## Update your wallet
 ### Cold wallet masternode (VPS) 
