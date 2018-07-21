@@ -28,9 +28,7 @@ Go to your prefered installation folder. Generally `/home/user/` or `/root/` if 
 Clone the Sentinel repo and install Python dependencies.
 
     $ cd $HOME/.absolutecore
-    $ git clone https://github.com/absolute-community/sentinel.git && cd sentinel
-    $ virtualenv ./venv
-    $ ./venv/bin/pip install -r requirements.txt
+    $ git clone https://github.com/absolute-community/sentinel.git && cd sentinel && virtualenv ./venv && ./venv/bin/pip install -r requirements.txt
 
 ### 3. Set up Cron
 
