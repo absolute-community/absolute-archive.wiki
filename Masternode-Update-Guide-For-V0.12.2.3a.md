@@ -43,6 +43,7 @@ Remove old reference
 
 
 Create symblink as it will be easier for next update  
+`cd $HOME`   
 `ln -s $PWD/Absolute/absolute-cli /usr/local/bin/absolute-cli`  
 `ln -s $PWD/Absolute/absoluted /usr/local/bin/absoluted` 
 
