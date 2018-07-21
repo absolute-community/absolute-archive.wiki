@@ -26,7 +26,7 @@ Paste the command:
 Press ENTER to generate your private key  
 Save the output. It will be needed in upcoming steps.  
 
-**Wait for 15 confirmations of your collateral (25000 ABS) before running the next command!**
+**Wait for 15 confirmations of your collateral (2500 ABS) before running the next command!**
 
 Paste the command:  
 `masternode outputs`
