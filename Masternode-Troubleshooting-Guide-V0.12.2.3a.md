@@ -6,7 +6,7 @@
 
 2. Log in to your VPS using Putty
 
-3. Run command: `cd Absolute`
+3. Run command: `cd Absolute`   
 
 4. Check you are on the latest block and have a number of connections to the network. Run command: `absolute-cli getinfo` (You can check the current block number from: http://explorer.absolutecoin.net/ ) 
 You can also run the command: `absolute-cli mnsync status`, this will tell your masternode has synced correctly with the network. The command should report back "AssetName": "MASTERNODE_SYNC_FINISHED".
@@ -21,9 +21,9 @@ If the node reports  “not capable Masternode: Masternode not in masternode lis
 
 8. Add V0.12.2.3a node list to all absolute.conf files. We recommend adding the node list to the absolute.conf file in .absolutecore on your Linux VPS.
 
-This can be done using this command set from root or home directory:
-`cd .absolutecore`
-`nano absolute.conf`
+This can be done using this command set from root or home directory:      
+`cd .absolutecore`    
+`nano absolute.conf`    
 Add the node list to the bottom of the file
 
 Then add the same list to the absolute.conf in windows. This can be found where your wallet.dat file is stored. The default absolutecore folder location is in %appdata% (you can type this into start menu and hit enter) 
@@ -37,15 +37,16 @@ Add the node list to the bottom of the file
 
 13. Change directory to this folder. For instance "cd .absolutecore/sentinel”
 
-14. Run this command: `git pull`
+14. Run this command: `git pull`     
 
 This will update sentinel from the absolute repository on Guthub. If your sentinel installation was done a very long time ago, you may find it was installed from the original repository which is now not in service. If it says it is up-to-date and you know that the last time you installed sentinel was before 8 of July 2018. Then double check the version in the next step. 
 
 14. Run this command from the Sentinel folder: `./venv/bin/py.test ./test` (You should a return message reading “23 passed” 
 
-15. Check that your sentinel version is correct. From the sentinel folder:
-`cd lib`
-`nano config.py`
+15. Check that your sentinel version is correct. 
+From the sentinel folder:     
+`cd lib`     
+`nano config.py`     
 Check on line 15 that it says: sentinel_version = "1.2.0"
 
 If it does say "1.2.0" continue to step to 18
@@ -58,7 +59,7 @@ If it says any number lower than 1.2.0, continue to step 16.
 
 from any folder on your VPS run: `crontab –e` 
 
-at the bottom of the file make sure this line is present:
+at the bottom of the file make sure this line is present:      
 `* * * * * cd $HOME/.absolutecore/sentinel && ./venv/bin/python bin/sentinel.py >/dev/null 2>&1`
 
 If it’s not, add it. exit using crtl +O, then crtl + X. 
