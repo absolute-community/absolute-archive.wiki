@@ -38,14 +38,14 @@ Copy absolute-cli and absoluted to your Absolute folder
 `sudo cp absolute_12.2.3_linux/absoluted Absolute/absoluted`  
 
 Remove old reference  
-`rm -rf /usr/local/bin/absolute-cli`  
-`rm -rf /usr/local/bin/absoluted`  
+`sudo rm -rf /usr/local/bin/absolute-cli`  
+`sudo rm -rf /usr/local/bin/absoluted`  
 
 
 Create symblink as it will be easier for next update  
 `cd $HOME`   
-`ln -s $PWD/Absolute/absolute-cli /usr/local/bin/absolute-cli`  
-`ln -s $PWD/Absolute/absoluted /usr/local/bin/absoluted` 
+`sudo ln -s $PWD/Absolute/absolute-cli /usr/local/bin/absolute-cli`  
+`sudo ln -s $PWD/Absolute/absoluted /usr/local/bin/absoluted` 
 
 Restart your MN  
 `absolute-cli stop`  
