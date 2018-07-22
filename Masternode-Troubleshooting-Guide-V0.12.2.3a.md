@@ -22,8 +22,10 @@ If the node reports  “not capable Masternode: Masternode not in masternode lis
 8. Add V0.12.2.3a node list to all absolute.conf files. We recommend adding the node list to the absolute.conf file in .absolutecore on your Linux VPS.
 
 This can be done using this command set from root or home directory:      
+
 `cd .absolutecore`    
 `nano absolute.conf`    
+
 Add the node list to the bottom of the file
 
 Then add the same list to the absolute.conf in windows. This can be found where your wallet.dat file is stored. The default absolutecore folder location is in %appdata% (you can type this into start menu and hit enter) 
@@ -44,9 +46,11 @@ This will update sentinel from the absolute repository on Guthub. If your sentin
 14. Run this command from the Sentinel folder: `./venv/bin/py.test ./test` (You should a return message reading “23 passed” 
 
 15. Check that your sentinel version is correct. 
-From the sentinel folder:     
+From the sentinel folder:  
+   
 `cd lib`     
 `nano config.py`     
+
 Check on line 15 that it says: sentinel_version = "1.2.0"
 
 If it does say "1.2.0" continue to step to 18
