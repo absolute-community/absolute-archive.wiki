@@ -50,4 +50,4 @@ You can check explorer for the latest block number: https://explorer.absolutecoi
 
 8. Check your balance again with: absolute-cli getbalance, your funds will be available to be resent on the correct version. 
 
-If you are still having issues after these steps, please report the issues in the support channel on our Discord server: https://discord.gg/FhtgzY8
+If you are still having issues after these steps, please report the issue in the support channel on our Discord server: https://discord.gg/FhtgzY8
