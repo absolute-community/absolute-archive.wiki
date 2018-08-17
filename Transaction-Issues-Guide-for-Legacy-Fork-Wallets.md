@@ -1,10 +1,10 @@
-# Troubleshooting Guide to Transaction Issues on Older Wallet Versions
+# Troubleshooting Guide to Transaction Issues on Older Wallet Versions or Forks caused by old wallets.
 
-If you have sent ABS over the network during the upgrade process and the recipient has not received the funds. You can follow this guide to cover your funds as long as there is no transaction hash record in the explorer: https://explorer.absolutecoin.net/. 
+If you have sent ABS over the network and have not received the funds. You can follow this guide to cover your funds as long as there is no transaction hash record in the explorer: https://explorer.absolutecoin.net/. 
 
 The transaction process is now no longer available to send coins on older version wallets. This is expected behaviour to protect the network. 
 
-If you have sent funds using V12.2.1 or V12.2.2a and have issues with the transaction, please follow the following steps:
+Please follow the following steps:
 
 ## Windows, Mac or Linux Wallets with GUI
 
