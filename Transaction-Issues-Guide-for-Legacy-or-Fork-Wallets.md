@@ -46,7 +46,7 @@ You can check explorer for the latest block number: https://explorer.absolutecoi
 5. Check your wallet address: absolute-cli getbalance, if the amount is still incorrect proceed to 6. 
 
 6.  Stop the wallet: absolute-cli stop
-7. restart the wallet with: absoluted –daemon –zapwallettxes=1
+7. restart the wallet with: absoluted -–daemon –zapwallettxes=1
 
 8. Check your balance again with: absolute-cli getbalance, your funds will be available to be resent on the correct version. 
 
