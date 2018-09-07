@@ -1,10 +1,6 @@
-# Node List for V0.12.2.3a
+# Node List for V0.12.2.4a
 
-Here is a node list which you can use to get your Masternode collateral accepted on the network. This will not be needed once the network has a higher adoption rate on V0.12.2.3a
-
-This is basic mechanics of decentralised networks. You as early adopters, on the new release will be asking verification from surrounding nodes for consensus on adding your 2500 ABS node to the masternode list. V12.2.2a nodes will not accept your new collateral as they are only interested in 1000 ABS nodes. This system is here to protect us all, but can also be a hindrance when updating in this way. 
-
-Therefore, until the network as more nodes on the new release, we would recommend that you add this list below to all absolute.conf files before starting any wallet. This will mean that you are "surrounded" by other nodes using V12.2.3a meaning consensus is easier to obtain for being added to the masternode list.
+In the unlikely event of any issues with the DNS seed nodes not connecting you to the network, here is a list of protocol 70209 nodes which can be added to your absolute.conf file with your wallet folder.
 
 addnode=139.99.202.1:18888  
 addnode=139.99.41.242:18888  
