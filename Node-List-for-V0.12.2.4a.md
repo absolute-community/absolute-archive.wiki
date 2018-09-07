@@ -1,6 +1,6 @@
 # Node List for V0.12.2.4a
 
-In the unlikely event of any issues with the DNS seed nodes not connecting you to the network, here is a list of protocol 70209 nodes which can be added to your absolute.conf file with your wallet folder.
+In the unlikely event of any issues with the DNS seed nodes not connecting you to the network, here is a list of protocol 70209 nodes which can be added to your absolute.conf file within your wallet folder.
 
 addnode=139.99.202.1:18888  
 addnode=139.99.41.242:18888  
