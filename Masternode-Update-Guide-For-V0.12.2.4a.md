@@ -1,20 +1,18 @@
-## Here we are! Collateral increase to 2500 ABS
-
 # /!\ If you are running a local wallet, backup it up first /!\
 
-### Pre-configuration to V0.12.2.3a.
+### Pre-configuration to V0.12.2.4a.
 1000 ABS Masternodes will be disabled on 25 July. After this date no rewards will be issued to these nodes. You cannot upgrade your Masternode with the same Masternode Private key which you used on 1000 ABS Masternodes. These musts all be generated again from the new wallet.
 
 You must edit your MN lines within the masternode.conf file. The Masternode private keys and transaction hashes from the new 2500 ABS transaction must be added for each Masternode.
 
 Before creating you MN, be sure to have the latest version of all the binaries.
 
-### Update Sentinel to v1.2
-Sentinel V1.2 will be mandatory after the spork is activated on the 25th of July 2018. After this any Masternode that does not show as “Enabled” will not be rewarded. 
+### Sentinel to v1.2
+Sentinel V1.2 will be mandatory since the spork was activated on the 25th of July 2018. Any Masternode that does not show as “Enabled” will not be rewarded. 
 
-On you VPS, you don't need to stop/start or anything with sentinel. 
+On you VPS, you don't need to stop/start or anything with sentinel if you are already at version V1.2. 
 
-Go to your sentinel folder
+If in any doubt, go to your sentinel folder
 
 Execute command: `git pull`. This command will get changed files only from the git hub repository. That's it, sentinel update is done. Here is an example:
 
@@ -28,14 +26,14 @@ Go to your home folder or install folder
 `cd $HOME` hit ENTER  
 
 Download the last release   
-`wget https://github.com/absolute-community/absolute/releases/download/12.2.3/absolute_12.2.3_linux.tar.gz -O absolute_12.2.3_linux.tar.gz`  
+`wget https://github.com/absolute-community/absolute/releases/download/12.2.4/absolute_12.2.4_linux.tar.gz -O absolute_12.2.4_linux.tar.gz`  
 
 Decompress  
-`tar -zxvf absolute_12.2.3_linux.tar.gz`
+`tar -zxvf absolute_12.2.4_linux.tar.gz`
 
 Copy absolute-cli and absoluted to your Absolute folder  
-`sudo cp absolute_12.2.3_linux/absolute-cli Absolute/absolute-cli`  
-`sudo cp absolute_12.2.3_linux/absoluted Absolute/absoluted`  
+`sudo cp absolute_12.2.4_linux/absolute-cli Absolute/absolute-cli`  
+`sudo cp absolute_12.2.4_linux/absoluted Absolute/absoluted`  
 
 Remove old reference  
 `sudo rm -rf /usr/local/bin/absolute-cli`  
