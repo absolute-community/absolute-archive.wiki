@@ -45,8 +45,8 @@ Create symblink as it will be easier for next update
 `sudo ln -s $PWD/Absolute/absolute-cli /usr/local/bin/absolute-cli`  
 `sudo ln -s $PWD/Absolute/absoluted /usr/local/bin/absoluted` 
 
-Add additional dependencies
-`sudo apt-get install libzmq3-dev`
+Add additional dependencies   
+`sudo apt-get install libzmq3-dev`   
 `sudo apt-get install libminiupnpc-dev`
 
 Restart your MN  
