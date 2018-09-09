@@ -33,8 +33,8 @@ PDF Guide: [Absolute - Masternode Configuration on Windows](https://info.absolut
 
 ## 3. Upgrade Guides
 ### 3.1 [Masternode Update Guide For V12.2.3a](https://github.com/absolute-community/absolute/wiki/Masternode-Update-Guide-For-V0.12.2.3a)
-If you are upgrading from V0.12.2.1a or V0.12.2.2a, this guide will show you how to correctly upgrade to version V0.12.2.3a.     
-PDF Guide: [Absolute - Masternode Update Guide For V12.2.3a](https://info.absolutecoin.net/docs/Absolute%20-%20Masternode%20Update%20Guide%20For%20V0.12.2.3a.pdf)
+If you are upgrading from V0.12.2.1a, V0.12.2.2a and V0.12.2.3a this guide will show you how to correctly upgrade to version V0.12.2.4a.     
+PDF Guide: [Absolute - Masternode Update Guide For V12.2.4a](https://info.absolutecoin.net/docs/Absolute%20-%20Masternode%20Update%20Guide%20For%20V0.12.2.4a.pdf)
 
 
 
