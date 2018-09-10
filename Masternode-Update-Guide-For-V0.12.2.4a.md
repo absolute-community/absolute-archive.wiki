@@ -31,6 +31,9 @@ Download the last release
 Decompress  
 `tar -zxvf absolute_12.2.4_linux.tar.gz`
 
+Stop MN   
+`absolute-cli stop`   
+
 Copy absolute-cli and absoluted to your Absolute folder  
 `sudo cp absolute_12.2.4_linux/absolute-cli Absolute/absolute-cli`  
 `sudo cp absolute_12.2.4_linux/absoluted Absolute/absoluted`  
@@ -50,7 +53,6 @@ Add additional dependencies
 `sudo apt-get install libminiupnpc-dev`
 
 Restart your MN  
-`absolute-cli stop`  
 `absoluted -daemon`
 
 
