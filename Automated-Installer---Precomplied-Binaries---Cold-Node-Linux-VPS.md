@@ -54,7 +54,8 @@ Restart your local Absolute wallet
 * Log in to your VPS. The VPS provider should give you both the username and the password.
 
 ### 3.Masternode installation and setup
-Login to your VPS with Putty.  
+Login to your VPS with Putty.   
+This script is designed to run on 16.04 Ubuntu. Please check your version before installing.   
 
 Navigate to your desired installation folder.  
 Default is /home/user or /root/  
