@@ -1,4 +1,4 @@
-# Troubleshooting Guide to Transaction Issues on Older Wallet Versions or Forks caused by old wallets.
+# Troubleshooting Guide to to recover troubled transactions 
 
 If you have sent ABS over the network and have not received the funds. You can follow this guide to cover your funds as long as there is no transaction hash record in the explorer: https://explorer.absolutecoin.net/. 
 
@@ -8,22 +8,26 @@ Please follow the following steps:
 
 ## Windows, Mac or Linux Wallets with GUI
 
-1. Update your wallet to V12.2.3a. A guide to doing this is available here: https://github.com/absolute-community/absolute/wiki/Masternode-Update-Guide-For-V0.12.2.3a
+1. Update your wallet to V12.2.4a. A guide to doing this is available here: https://github.com/absolute-community/absolute/wiki/Masternode-Update-Guide-For-V0.12.2.4a
 
 2. Start the wallet
 
 3. Add the node list to the absolute.conf from Tools > Open wallet Configuration File
-Add in the node list to the bottom of the file, list can be found here: https://github.com/absolute-community/absolute/wiki/Node-List-for-V0.12.2.3a
+Add in the node list to the bottom of the file, list can be found here: https://github.com/absolute-community/absolute/wiki/Node-List-for-V0.12.2.4a
 
 4. Restart your wallet
 
 5. Once updated, check that you are on the latest block using Tools > Information. You can check the latest block number on explorer here: https://explorer.absolutecoin.net/
-6. Once complete, if your funds are not available. Go to Tools > Wallet repair > Recover Transactions 1
-7. Allow the wallet to recheck the chain, you should then receive the funds. 
+
+5. Once complete, if your funds are not available. Go to Tools > Wallet repair > Rescan Blockchain Files
+
+7. Once complete, if your funds are not available. Go to Tools > Wallet repair > Recover Transactions 1
+
+8. Allow the wallet to recheck the chain, you should then receive the funds. 
 
 ## For Linux / VPS - Terminal only 
 
-1. Update your wallet to V12.2.3a. A guide to doing this is available here: https://github.com/absolute-community/absolute/wiki/Masternode-Update-Guide-For-V0.12.2.3a
+1. Update your wallet to V12.2.4a. A guide to doing this is available here: https://github.com/absolute-community/absolute/wiki/Masternode-Update-Guide-For-V0.12.2.4a
 
 2. Stop the Wallet: absolute-cli stop
 
