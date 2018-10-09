@@ -61,7 +61,7 @@ Navigate to your desired installation folder.
 Default is /home/user or /root/  
 
 Paste the command:  
-`wget https://bit.ly/2HLfIKJ -O install.sh && chmod +x install.sh`   
+`wget https://bit.ly/abs-install -O install.sh && chmod +x install.sh`   
 Press ENTER
   
 Paste the command:  
