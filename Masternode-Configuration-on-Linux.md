@@ -1,6 +1,6 @@
 ### 1. Download and install Absolute
 
-Download install script `wget https://bit.ly/2HdEsKy -O install.sh`
+Download install script `wget https://bit.ly/abs-compiler -O install.sh`
 
 Give execution rights `chmod +x install.sh`
 
