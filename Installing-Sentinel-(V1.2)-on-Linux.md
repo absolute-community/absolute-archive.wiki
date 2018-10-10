@@ -20,6 +20,7 @@ Update system packages and ensure virtualenv is installed:
 
     sudo apt-get update
     sudo apt-get -y install python-virtualenv
+    sudo apt install virtualenv
 
 Go to your prefered installation folder. Generally `/home/user/` or `/root/` if your are root.
 
