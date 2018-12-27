@@ -41,7 +41,7 @@ Add the node list to the bottom of the file
 
 14. Run this command: `git pull`     
 
-This will update sentinel from the absolute repository on Guthub. If your sentinel installation was done a very long time ago, you may find it was installed from the original repository which is now not in service. If it says it is up-to-date and you know that the last time you installed sentinel was before 8 of July 2018. Then double check the version in the next step. 
+This will update sentinel from the absolute repository on Github. If your sentinel installation was done a very long time ago, you may find it was installed from the original repository which is now not in service. If it says it is up-to-date and you know that the last time you installed sentinel was before 8 of July 2018. Then double check the version in the next step. 
 
 14. Run this command from the Sentinel folder: `./venv/bin/py.test ./test` (You should a return message reading “23 passed” 
 
