@@ -26,7 +26,7 @@ Go to your home folder or install folder
 `cd $HOME` hit ENTER  
 
 Download the last release   
-`wget https://github.com/absolute-community/absolute/releases/download/12.2.4/absolute_12.2.4_linux.tar.gz -O absolute_12.2.4_linux.tar.gz`  
+`wget https://github.com/absolute-community/absolute/releases/download/v12.2.4/absolute_12.2.4_linux.tar.gz -O absolute_12.2.4_linux.tar.gz`  
 
 Decompress  
 `tar -zxvf absolute_12.2.4_linux.tar.gz`
