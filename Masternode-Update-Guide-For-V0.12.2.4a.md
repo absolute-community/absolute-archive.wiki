@@ -66,13 +66,5 @@ Restart cold nodes
 
 Just replace the files with the new ones, then restart wallet / daemon.
 
-If your wallet logo does not update straight away:
-From the start menu type:
-`run`
-
-Then run command:
-`ie4uinit.exe -show` 
-
-
 Block information can be found on explorer here:
 https://explorer.absolutecoin.net/ or https://mninfo.absolutecoin.net
