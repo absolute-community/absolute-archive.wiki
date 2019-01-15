@@ -1,9 +1,7 @@
 # /!\ If you are running a local wallet, backup it up first /!\
 
 ### Pre-configuration to V0.12.2.4a.
-1000 ABS Masternodes will be disabled on 25 July. After this date no rewards will be issued to these nodes. You cannot upgrade your Masternode with the same Masternode Private key which you used on 1000 ABS Masternodes. These musts all be generated again from the new wallet.
-
-You must edit your MN lines within the masternode.conf file. The Masternode private keys and transaction hashes from the new 2500 ABS transaction must be added for each Masternode.
+You must edit your MN lines within the masternode.conf file. The Masternode private keys and transaction hashes from the a 2500 ABS transaction must be added for each Masternode.
 
 Before creating you MN, be sure to have the latest version of all the binaries.
 
