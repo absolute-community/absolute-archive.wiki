@@ -92,8 +92,7 @@ Set up a crontab entry to call Sentinel every minute:
 
 In the crontab editor, add the line you copied before.  
 
-    * * * * * cd /[copied path]/sentinel && ./venv/bin/python bin/sentinel.py >/dev/null 2>&1
-
+    * * * * * cd /root/.absolutecore/sentinel && ./venv/bin/python bin/sentinel.py >/dev/null 2>&1
 
 ### 5.Starting the Masternode
 Open the ’Masternodes’ tab in your local Absolute wallet.  
