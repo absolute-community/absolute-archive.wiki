@@ -10,7 +10,7 @@ a VPS server running Ubuntu Linux 16.04 with multiple IP addresses
 
 ### How to do it
 
-**1. On your local computer
+### 1. On your local computer
 
 Download the last version of ABS wallet from the github repository found here:
 
